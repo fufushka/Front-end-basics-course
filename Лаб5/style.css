@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  padding: 24px 32px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
+  color: #1b1b1b;
+  background-color: #ffffff;
+}
+
+h1 {
+  font-size: 26px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+.tasks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  margin-bottom: 12px;
+  padding: 6px 8px;
+}
+
+.row label {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.row input {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #888888;
+  border-radius: 4px;
+}
+
+.row.error {
+  background-color: #fde8ea;
+}
+
+.row.error input {
+  border: 2px solid #c62828;
+}
+
+button {
+  padding: 8px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  color: #c62828;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td {
+  width: 50px;
+  height: 45px;
+  border: 1px solid #1b1b1b;
+  font-weight: bold;
+  text-align: center;
+  user-select: none;
+}
