@@ -1,0 +1,88 @@
+.slider {
+  position: relative;
+}
+
+.slider-track {
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 56px;
+  margin-top: -28px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #0b3a5c;
+  cursor: pointer;
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+}
+
+.slider-arrow img {
+  width: 16px;
+}
+
+.slider-arrow:hover {
+  transform: scale(1.2);
+}
+
+.slider-arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+  transform: none;
+}
+
+.arrow-left {
+  left: -10px;
+}
+
+.arrow-right {
+  right: -10px;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 26px;
+}
+
+.slider-dot {
+  width: 26px;
+  height: 26px;
+  padding: 8px;
+  border: 0;
+  border-radius: 13px;
+  background-color: #cfdbe5;
+  background-clip: content-box;
+  color: #0b3a5c;
+  cursor: pointer;
+  transition:
+    width 0.3s,
+    background-color 0.3s;
+}
+
+.slider-dot:hover {
+  background-color: #9aa8b5;
+  color: #0b3a5c;
+}
+
+.slider-dot.is-active {
+  width: 44px;
+  background-color: #ff3e7f;
+  color: #0b3a5c;
+}

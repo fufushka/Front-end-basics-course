@@ -1,0 +1,63 @@
+.emergency {
+  padding: 100px 0;
+  background-color: #6b5134;
+  background-image: url("../assets/img/emergency.jpg");
+  background-position: center 40%;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.emergency-card {
+  max-width: 430px;
+  padding: 54px 48px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  color: #3c4a57;
+}
+
+.emergency-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 30px;
+  border-radius: 50%;
+  background-color: #e4f3fc;
+  color: #1a95e0;
+}
+
+.emergency-card h2 {
+  margin-bottom: 18px;
+  font-size: 31px;
+}
+
+.emergency-hours {
+  margin-bottom: 34px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .emergency {
+    padding: 80px 0;
+  }
+
+  .emergency-card {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .emergency {
+    padding: 60px 0;
+  }
+
+  .emergency-card {
+    padding: 34px 24px;
+  }
+
+  .emergency-card h2 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,75 @@
+.booking-info-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.info-card {
+  padding: 30px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  color: #5c6b7a;
+  box-shadow: 0 20px 50px rgba(11, 58, 92, 0.08);
+}
+
+.info-title {
+  margin-bottom: 16px;
+  font-size: 21px;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.step-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #e4f3fc;
+  color: #1a95e0;
+  font-family: "Nunito", Arial, sans-serif;
+  font-weight: 800;
+}
+
+.info-hours {
+  margin-top: 12px;
+}
+
+.info-hours li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-top: 1px solid #e6eef4;
+}
+
+.info-hours li span + span {
+  color: #0b3a5c;
+  font-weight: 700;
+}
+
+.info-card-blue {
+  background-color: #0a8fdc;
+  background-image: url("../assets/img/paw-pattern.svg");
+  background-size: 120px 120px;
+  color: #ffffff;
+}
+
+.info-card-blue .info-title {
+  color: #ffffff;
+}
+
+.info-card-blue p {
+  margin-bottom: 20px;
+}

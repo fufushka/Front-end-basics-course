@@ -1,0 +1,51 @@
+.help {
+  padding: 100px 0;
+  background-color: #0a8fdc;
+  background-image: url("../assets/img/paw-pattern.svg");
+  background-size: 120px 120px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.help h2 {
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-size: 44px;
+}
+
+.help p {
+  max-width: 620px;
+  margin: 0 auto 34px;
+  font-size: 16px;
+}
+
+.help-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .help {
+    padding: 80px 0;
+  }
+
+  .help h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  .help {
+    padding: 60px 0;
+  }
+
+  .help h2 {
+    font-size: 28px;
+  }
+
+  .help p {
+    font-size: 15px;
+  }
+}

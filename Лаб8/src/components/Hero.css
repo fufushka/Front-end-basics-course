@@ -1,0 +1,241 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 110px;
+  background-color: #eef7fd;
+  color: #5c6b7a;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.hero-text {
+  padding: 80px 0 40px;
+}
+
+.hero-text h1 {
+  max-width: 540px;
+  font-size: 62px;
+}
+
+.hero-text p {
+  max-width: 430px;
+  margin: 20px 0 34px;
+  font-size: 17px;
+}
+
+.hero-card {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  max-width: 480px;
+  margin-top: 46px;
+  padding: 6px 26px 6px 6px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0b3a5c;
+  box-shadow: 0 14px 34px rgba(11, 58, 92, 0.08);
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s;
+}
+
+.hero-card:hover {
+  box-shadow: 0 20px 40px rgba(11, 58, 92, 0.14);
+  transform: translateY(-3px);
+}
+
+.hero-card-photo {
+  flex-shrink: 0;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.hero-card-title {
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.hero-card-arrow {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  border: 1px solid #d5dde5;
+  border-radius: 50%;
+  transition:
+    border-color 0.25s,
+    transform 0.25s;
+}
+
+.hero-card:hover .hero-card-arrow {
+  border-color: #ff3e7f;
+  transform: translateX(4px);
+}
+
+.hero-image {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.hero-circle {
+  position: absolute;
+  left: 8%;
+  bottom: -40px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background-color: #ffc700;
+  color: #0b3a5c;
+}
+
+.hero-dog {
+  position: relative;
+  width: 480px;
+  margin-bottom: -110px;
+}
+
+.bone-top {
+  top: 70px;
+  left: 6%;
+  transform: rotate(-30deg);
+}
+
+.bone-bottom {
+  bottom: 30px;
+  left: 0;
+  transform: rotate(25deg);
+}
+
+@media (max-width: 1100px) {
+  .hero-text h1 {
+    font-size: 52px;
+  }
+
+  .hero-dog {
+    width: 410px;
+  }
+
+  .hero-circle {
+    width: 290px;
+    height: 290px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .hero-text {
+    padding: 50px 0 0;
+    text-align: center;
+  }
+
+  .hero-text h1,
+  .hero-text p {
+    max-width: none;
+  }
+
+  .hero-text h1 {
+    font-size: 46px;
+  }
+
+  .hero-card {
+    margin: 36px auto 0;
+    text-align: left;
+  }
+
+  .hero-image {
+    justify-content: center;
+    min-height: 380px;
+  }
+
+  .hero-dog {
+    width: 340px;
+  }
+
+  .hero-circle {
+    left: 50%;
+    bottom: -30px;
+    width: 250px;
+    height: 250px;
+    margin-left: -210px;
+  }
+
+  .bone-top {
+    left: 12%;
+  }
+
+  .bone-bottom {
+    left: 6%;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-bottom: 80px;
+  }
+
+  .hero-text {
+    padding-top: 36px;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .hero-text p {
+    margin: 16px 0 26px;
+    font-size: 15px;
+  }
+
+  .hero-card {
+    gap: 14px;
+    margin-top: 30px;
+    padding: 6px 12px 6px 6px;
+  }
+
+  .hero-card-photo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .hero-card-title {
+    font-size: 15px;
+  }
+
+  .hero-card-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-image {
+    min-height: 300px;
+  }
+
+  .hero-dog {
+    width: 270px;
+    margin-bottom: -80px;
+  }
+
+  .hero-circle {
+    bottom: -20px;
+    width: 190px;
+    height: 190px;
+    margin-left: -160px;
+  }
+}

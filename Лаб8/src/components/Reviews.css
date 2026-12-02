@@ -1,0 +1,107 @@
+.reviews {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0 90px;
+  text-align: center;
+}
+
+.reviews-dog {
+  position: absolute;
+  top: 50px;
+  right: -60px;
+  width: 360px;
+  opacity: 0.1;
+  filter: grayscale(1);
+}
+
+.reviews-slider {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 70px;
+}
+
+.reviews-slider .slider-track {
+  gap: 40px;
+}
+
+.reviews-slider .slider-arrow {
+  top: 52%;
+}
+
+.review {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+}
+
+.avatar {
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 34px;
+  padding: 5px;
+  border: 3px solid #1a95e0;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #0b3a5c;
+  object-fit: cover;
+}
+
+.review blockquote p {
+  color: #0b3a5c;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.review figcaption {
+  margin-top: 38px;
+}
+
+.review-name {
+  display: block;
+  color: #1a95e0;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.review-role {
+  display: block;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .reviews {
+    padding: 80px 0 70px;
+  }
+
+  .reviews-slider {
+    padding: 0 44px;
+  }
+
+  .reviews-dog {
+    display: none;
+  }
+
+  .review blockquote p {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 600px) {
+  .reviews {
+    padding: 60px 0 50px;
+  }
+
+  .reviews-slider {
+    padding: 0;
+  }
+
+  .reviews-slider .slider-arrow {
+    display: none;
+  }
+
+  .review blockquote p {
+    font-size: 18px;
+  }
+}
