@@ -37,6 +37,10 @@
 - [`task1`](./Лаб7/task1) — завдання Лаб4 на React. Компоненти [`Header`](./Лаб7/task1/src/components/Header.jsx) і [`Image`](./Лаб7/task1/src/components/Image.jsx) — функції, [`Content`](./Лаб7/task1/src/components/Content.jsx) — клас. Сайт: https://fufushka.github.io/Front-end-basics-course/Лаб7/task1/dist/
 - [`task2`](./Лаб7/task2) — галерея з 8 товарів на основі компонента [`GoodsCard`](./Лаб7/task2/src/components/GoodsCard.jsx), фото, назва й ціна передаються через props. Сайт: https://fufushka.github.io/Front-end-basics-course/Лаб7/task2/dist/
 
+## Лабораторна робота №8 — «Верстка сайту за допомогою HTML-5 і CSS-3 за зразком»
+
+Каталог: [`Лаб8`](./Лаб8). Варіант 12: сайт ветклініки за макетом Pet Care з методички. Сторінка зверстана на HTML5 і CSS3 з адаптивним дизайном: три медіазапити (1100, 900 і 600 px) перебудовують сітки під ноутбук, планшет і телефон. Клік по блоку з відео відкриває модальне вікно (`<dialog>`) з плеєром YouTube — за це відповідає невеликий [`script.js`](./Лаб8/script.js). Сайт: https://fufushka.github.io/Front-end-basics-course/Лаб8/
+
 ## Запуск локально
 
 Лаб1–Лаб6: відкрити `index.html` потрібної лабораторної в браузері. Для Лаб6 потрібен інтернет: сторінка робить запит до randomuser.me.
@@ -45,6 +49,8 @@
 ```sh
 python3 -m http.server 8000
 ```
+
+Лаб8: верстку видно й при відкритті `index.html` як файлу, але YouTube у модальному вікні грає лише зі сторінки з адресою http(s), тому краще запустити сервер (як вище) і відкрити http://localhost:8000/Лаб8/.
 
 Лаб7 (React) потребує Node.js і npm. Кожне завдання запускається окремо:
 

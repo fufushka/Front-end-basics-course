@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="keywords"
+      content="Пустоляков, лабораторна робота, HTML5, CSS3, верстка за зразком, адаптивний дизайн, КПІ, ІК-41"
+    >
+    <meta
+      name="description"
+      content="Лабораторна робота №8 з курсу «Основи FE-технологій»: верстка сайту ветклініки за зразком на HTML5 і CSS3 з адаптивним дизайном."
+    >
+    <title>Пустоляков Д.Є., гр. ІК-41 - Лабораторна робота №8, варіант 12</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@800&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header" id="top">
+      <div class="topbar">
+        <div class="container topbar-inner">
+          <ul class="socials">
+            <li>
+              <a href="https://www.facebook.com/">
+                <img src="img/icon-facebook.svg" alt="Facebook" width="16" height="16">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/">
+                <img src="img/icon-instagram.svg" alt="Instagram" width="16" height="16">
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/">
+                <img src="img/icon-x.svg" alt="X (Twitter)" width="16" height="16">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/">
+                <img src="img/icon-linkedin.svg" alt="LinkedIn" width="16" height="16">
+              </a>
+            </li>
+          </ul>
+
+          <ul class="contacts">
+            <li>
+              <img src="img/icon-pin.svg" alt="" width="16" height="16">
+              вул. Зелена, 78А, Київ
+            </li>
+            <li>
+              <img src="img/icon-phone.svg" alt="" width="16" height="16">
+              <a href="tel:+380443673674">+38 (044) 367 36 74</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container navbar">
+        <a class="logo" href="#top">
+          <img src="img/logo.svg" alt="" width="40" height="40">
+          <span>Лапка</span>
+        </a>
+
+        <nav class="menu" aria-label="Головне меню">
+          <ul>
+            <li><a href="#top">Головна</a></li>
+            <li><a href="#services">Послуги</a></li>
+            <li><a href="#about">Про нас</a></li>
+            <li><a href="#reviews">Відгуки</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+          </ul>
+        </nav>
+
+        <a class="button button-small" href="#contacts">Записатися</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1>Рятуємо тварин, змінюємо життя</h1>
+            <p>
+              Ветклініка, грумінг і перетримка в одному місці. Працюємо із
+              собаками й котами з 2015 року.
+            </p>
+            <a class="button" href="#services">Наші послуги</a>
+
+            <a class="hero-card" href="#about">
+              <img
+                class="hero-card-photo"
+                src="img/puppies.jpg"
+                alt="Цуценята австралійської вівчарки"
+                width="420"
+                height="280"
+              >
+              <span class="hero-card-title">Турбота, на яку заслуговує ваш улюбленець</span>
+              <span class="hero-card-arrow">
+                <img src="img/icon-arrow.svg" alt="" width="16" height="16">
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-image">
+            <span class="hero-circle"></span>
+            <img class="bone bone-top" src="img/bone.svg" alt="" width="44" height="20">
+            <img class="bone bone-bottom" src="img/bone.svg" alt="" width="44" height="20">
+            <img
+              class="hero-dog"
+              src="img/hero-dog.webp"
+              alt="Цвергшнауцер у круглих окулярах"
+              width="760"
+              height="821"
+            >
+          </div>
+        </div>
+
+        <img class="hero-wave" src="img/wave.svg" alt="" width="1440" height="140">
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <h2 class="section-title">Наші послуги</h2>
+
+          <div class="services-row">
+            <img class="slider-arrow arrow-left" src="img/chevron-left.svg" alt="" width="16" height="32">
+
+            <ul class="service-list">
+              <li class="service">
+                <img
+                  src="img/service-treatment.jpg"
+                  alt="Мопс у захисному комірі після операції"
+                  width="700"
+                  height="467"
+                >
+                <div class="service-text">
+                  <h3>Лікування</h3>
+                  <p>Огляд, щеплення й аналізи. Лікар приймає без довгого чекання.</p>
+                </div>
+              </li>
+              <li class="service">
+                <img
+                  src="img/service-training.jpg"
+                  alt="Коргі й йоркширський терʼєр на прогулянці"
+                  width="700"
+                  height="467"
+                >
+                <div class="service-text">
+                  <h3>Дресирування</h3>
+                  <p>Вчимо базових команд і спокійно ходити на повідку.</p>
+                </div>
+              </li>
+              <li class="service">
+                <img
+                  src="img/service-cats.jpg"
+                  alt="Господиня гладить смугастого кота"
+                  width="700"
+                  height="467"
+                >
+                <div class="service-text">
+                  <h3>Догляд за котами</h3>
+                  <p>Грумінг, стрижка кігтів і перетримка, поки ви у відпустці.</p>
+                </div>
+              </li>
+            </ul>
+
+            <img class="slider-arrow arrow-right" src="img/chevron-right.svg" alt="" width="16" height="32">
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about-grid">
+          <a
+            class="about-photo"
+            href="https://www.youtube.com/watch?v=0Bmhjf0rKe8"
+            data-video="0Bmhjf0rKe8"
+            data-title="Surprised Kitty (Original)"
+          >
+            <img
+              class="about-img"
+              src="img/about.jpg"
+              alt="Хлопець і дівчина обіймають свого пса"
+              width="1107"
+              height="728"
+            >
+            <div class="play">
+              <img src="img/play.svg" alt="" width="80" height="80">
+              <span>Подивіться відео</span>
+            </div>
+          </a>
+
+          <div class="about-text">
+            <h2>Тварини давно стали членами родини</h2>
+            <p>
+              Ми почали з невеликого кабінету на два столи. Тепер у нас шість
+              лікарів і власний стаціонар.
+            </p>
+            <p>
+              Кожного пацієнта ведемо від першого огляду: записуємо щеплення,
+              вагу й алергії, тож через рік не доведеться пояснювати все
+              заново. Якщо щось турбує вночі, можна написати черговому лікарю.
+            </p>
+            <a class="button" href="#reviews">Детальніше</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="emergency" id="contacts">
+        <div class="container">
+          <div class="emergency-card">
+            <span class="emergency-icon">
+              <img src="img/icon-call.svg" alt="" width="28" height="28">
+            </span>
+            <h2>Екстрена допомога? Дзвоніть нам</h2>
+            <p>
+              Пн–Пт: 9:00–21:00<br>
+              Сб–Нд: 10:00–19:00
+            </p>
+            <a class="button" href="tel:+380448373678">+38 (044) 837 36 78</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews" id="reviews">
+        <img class="reviews-dog" src="img/hero-dog.webp" alt="" width="760" height="821">
+
+        <div class="container reviews-inner">
+          <h2 class="sr-only">Відгуки</h2>
+          <img class="slider-arrow arrow-left" src="img/chevron-left.svg" alt="" width="16" height="32">
+
+          <figure class="review">
+            <img class="avatar" src="img/avatar.jpg" alt="Олена Савчук" width="240" height="240">
+            <blockquote>
+              <p>
+                «Наш пес боїться лікарів, а тут уже на третьому візиті сам
+                зайшов у кабінет. Лікарка нікуди не поспішає, усе пояснює і
+                завжди має для нього смаколик.»
+              </p>
+            </blockquote>
+            <figcaption>
+              <span class="review-name">Олена Савчук</span>
+              <span class="review-role">Власниця собаки</span>
+            </figcaption>
+          </figure>
+
+          <img class="slider-arrow arrow-right" src="img/chevron-right.svg" alt="" width="16" height="32">
+        </div>
+      </section>
+
+      <section class="help">
+        <div class="container">
+          <h2>Шукаємо небайдужих</h2>
+          <p>
+            Притулок при клініці щомісяця приймає 10–15 тварин. Допомогти можна
+            грошима, кормом або часом: щосуботи волонтери гуляють із собаками.
+          </p>
+          <div class="help-buttons">
+            <a class="button button-outline" href="#about">Детальніше</a>
+            <a class="button" href="#contacts">Підтримати</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="video-modal" aria-label="Відео Surprised Kitty">
+      <div class="video-box">
+        <form method="dialog">
+          <button class="video-close" aria-label="Закрити відео">×</button>
+        </form>
+        <div class="video-frame"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
